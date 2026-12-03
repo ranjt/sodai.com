@@ -11,7 +11,8 @@
   "Larva of Edible frog / Piet Spaans / CC BY-SA 2.5",
   "European Common Frog Rana temporaria / Richard Bartz, Munich  / CC BY-SA 2.5",
   "(MHNT) Phlox paniculata famous light p / Didier Descouens / CC BY-SA 4.0",
-  "Yard long bean seeds / WingkLEE / Public domain"
+  "Yard long bean seeds / WingkLEE / Public domain",
+  "Newly laid spawn of a common frog / Nabokov / CC BY-SA 4.0"
  ],
  "slots": [
   {
@@ -135,36 +136,6 @@
    ]
   },
   {
-   "page": 1,
-   "box": [
-    412,
-    482,
-    498,
-    527
-   ],
-   "photo": "tadpole_1.jpg",
-   "num": 2,
-   "focus": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "page": 1,
-   "box": [
-    412,
-    531,
-    498,
-    576
-   ],
-   "photo": "frog_0.jpg",
-   "num": 4,
-   "focus": [
-    0.5,
-    0.5
-   ]
-  },
-  {
    "page": 2,
    "box": [
     20,
@@ -279,6 +250,51 @@
    ],
    "photo": "tadpole_1.jpg",
    "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    412.0,
+    482.0,
+    453.0,
+    527.0
+   ],
+   "photo": "fs5_2.jpg",
+   "num": 1,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    457.0,
+    482.0,
+    498.0,
+    527.0
+   ],
+   "photo": "tadpole_1.jpg",
+   "num": 2,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    457.0,
+    531.0,
+    498.0,
+    576.0
+   ],
+   "photo": "frog_0.jpg",
+   "num": 4,
    "focus": [
     0.5,
     0.5
