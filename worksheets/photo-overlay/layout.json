@@ -1,0 +1,288 @@
+{
+ "credits": [
+  "Monarch butterfly egg on a milkweed le / Lorie Shaull from St P / CC BY-SA 2.0",
+  "Monarch Caterpillar on Common Milkweed / U.S. Fish and Wildlife / Public domain",
+  "Monarch Butterfly Chrysalis (455534220 / ShenandoahNPS / Public domain",
+  "Monarch butterfly male (52341) / Rhododendrites / CC BY-SA 4.0",
+  "Chicken eggs in nest (4782183732) / brittgow / CC BY 2.0",
+  "Newly-hatched chickens / Otwarte Klatki / CC BY 2.0",
+  "Silver Ameraucana Pullet / Scratchcradle / CC BY-SA 3.0",
+  "Rooster and Hen 07 / SimonWaldherr / CC BY-SA 4.0",
+  "Larva of Edible frog / Piet Spaans / CC BY-SA 2.5",
+  "European Common Frog Rana temporaria / Richard Bartz, Munich  / CC BY-SA 2.5",
+  "(MHNT) Phlox paniculata famous light p / Didier Descouens / CC BY-SA 4.0",
+  "Yard long bean seeds / WingkLEE / Public domain"
+ ],
+ "slots": [
+  {
+   "page": 1,
+   "box": [
+    272.0,
+    482.0,
+    335.0,
+    527.0
+   ],
+   "photo": "butterfly_egg_2.jpg",
+   "num": 1,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    339.0,
+    482.0,
+    402.0,
+    527.0
+   ],
+   "photo": "caterpillar_2.jpg",
+   "num": 2,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    272.0,
+    531.0,
+    335.0,
+    576.0
+   ],
+   "photo": "chrysalis_0.jpg",
+   "num": 3,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    339.0,
+    531.0,
+    402.0,
+    576.0
+   ],
+   "photo": "butterfly_1.jpg",
+   "num": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    510.0,
+    482.0,
+    576.5,
+    527.0
+   ],
+   "photo": "chicken_egg_0.jpg",
+   "num": 1,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    580.5,
+    482.0,
+    647.0,
+    527.0
+   ],
+   "photo": "chick_0.jpg",
+   "num": 2,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    510.0,
+    531.0,
+    576.5,
+    576.0
+   ],
+   "photo": "young_chicken_3.jpg",
+   "num": 3,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    580.5,
+    531.0,
+    647.0,
+    576.0
+   ],
+   "photo": "hen_3.jpg",
+   "num": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    412,
+    482,
+    498,
+    527
+   ],
+   "photo": "tadpole_1.jpg",
+   "num": 2,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 1,
+   "box": [
+    412,
+    531,
+    498,
+    576
+   ],
+   "photo": "frog_0.jpg",
+   "num": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 2,
+   "box": [
+    20,
+    228,
+    130,
+    272
+   ],
+   "photo": "butterfly_1.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 2,
+   "box": [
+    20,
+    318,
+    130,
+    398
+   ],
+   "photo": "frog_0.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 2,
+   "box": [
+    20,
+    446,
+    130,
+    492
+   ],
+   "photo": "hen_3.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 2,
+   "box": [
+    20,
+    545,
+    130,
+    650
+   ],
+   "photo": "plant_0.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 3,
+   "box": [
+    150,
+    175,
+    285,
+    275
+   ],
+   "photo": "caterpillar_2.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 3,
+   "box": [
+    480,
+    165,
+    615,
+    262
+   ],
+   "photo": "chicken_egg_0.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 3,
+   "box": [
+    150,
+    350,
+    285,
+    440
+   ],
+   "photo": "seed_2.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "page": 3,
+   "box": [
+    480,
+    345,
+    615,
+    435
+   ],
+   "photo": "tadpole_1.jpg",
+   "num": null,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

@@ -10,14 +10,14 @@ from PIL import Image
 
 layout, photos, src, out = sys.argv[1:5]
 L = json.load(open(layout)); K = 72 / 80
-rd = PdfReader(src); wr = PdfWriter()
+rd = PdfReader(src); wr = PdfWriter(clone_from=rd)
 
 def cover(im, bw, bh, fx, fy):
     w, h = im.size; s = max(bw / w, bh / h); cw, ch = bw / s, bh / s
     x0 = min(max(fx * w - cw / 2, 0), w - cw); y0 = min(max(fy * h - ch / 2, 0), h - ch)
     return im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((int(bw * 4), int(bh * 4)), Image.LANCZOS)
 
-for pno, page in enumerate(rd.pages, start=1):
+for pno, page in enumerate(wr.pages, start=1):
     W, H = float(page.mediabox.width), float(page.mediabox.height)
     buf = io.BytesIO(); c = canvas.Canvas(buf, pagesize=(W, H))
     for s in L['slots']:
@@ -30,7 +30,7 @@ for pno, page in enumerate(rd.pages, start=1):
         if s.get('num'):
             c.setFillColorRGB(.1, .1, .1); c.circle(x0 + 7, H - y0 - 7, 5.2, stroke=0, fill=1)
             c.setFillColorRGB(1, 1, 1); c.setFont('Helvetica-Bold', 7); c.drawCentredString(x0 + 7, H - y0 - 9.4, str(s['num']))
-    if pno == len(rd.pages) and L.get('credits'):
+    if pno == len(wr.pages) and L.get('credits'):
         c.setFillColorRGB(.3, .3, .3); c.setFont('Helvetica', 4.6)
         ty = H - 845 * K
         c.drawString(40, ty, 'Photographs: Wikimedia Commons (public domain, CC BY or CC BY-SA). Credits:')
@@ -41,6 +41,6 @@ for pno, page in enumerate(rd.pages, start=1):
         lines.append(line)
         for i, t in enumerate(lines): c.drawString(40, ty - 6 * (i + 1), t)
     c.save(); buf.seek(0)
-    page.merge_page(PdfReader(buf).pages[0]); wr.add_page(page)
-wr.add_metadata(rd.metadata or {}); wr.write(out)
+    page.merge_page(PdfReader(buf).pages[0])
+wr.write(out)
 print('written', out)
