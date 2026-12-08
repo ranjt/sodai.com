@@ -99,4 +99,12 @@ svg.wr{display:block;overflow:visible}
 .cnt{display:flex;gap:3mm}.cnt div{flex:1;font:600 4.6mm Fredoka;display:flex;align-items:center;gap:2mm}.cnt i{width:12mm;height:10mm;border:.6mm solid #333;border-radius:2mm}
 .fb{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:4.6mm;border-top:.5mm dotted #999;padding-top:2mm}.sm{display:flex;gap:3mm}
 '''
-open(os.path.join(H,'ict-handwriting.html'),'w').write(f'<!doctype html><meta charset=utf-8><title>ICT handwriting worksheet</title><style>{CSS}</style>{page1}{page2}')
+BW=[('#dff0d8','#fff'),('#3cae5c','#000'),('#e57a7a','#999'),('#7aa','#777'),('#ffe27a','#fff'),('#e7b800','#000'),('#e8f5e0','#fff'),('#e3f1fb','#fff'),('#fff1d6','#fff'),('#fff6c8','#fff'),('#fafafa','#fff'),
+ ('linear-gradient(90deg,#1b77c2,#f2b705)','#000'),('#555','#000'),('#aaa','#888')]
+out=f'<!doctype html><meta charset=utf-8><title>ICT handwriting worksheet</title><style>{CSS}</style>{page1}{page2}'
+if os.environ.get('BW'):
+    for a,b in BW: out=out.replace(a,b)
+    out=out.replace('green dot','black dot')
+    out=out.replace('.fields div{','.fields div{border:.5mm solid #000;').replace('.wb{','.wb{border:.5mm solid #000;')
+    out=out.replace('.pg:before{','.pg:before{border-style:solid !important;')
+open(os.path.join(H,'ict-handwriting-bw.html' if os.environ.get('BW') else 'ict-handwriting.html'),'w').write(out)
