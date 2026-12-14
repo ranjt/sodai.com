@@ -31,6 +31,7 @@ P = {  # 48x48 line icons
 'music':'<path d="M18 36V10l20-5v26"/><circle cx="12" cy="36" r="6" fill="#000"/><circle cx="32" cy="32" r="6" fill="#000"/>',
 'bn':'<text x="24" y="38" font-family="FreeSerif,serif" font-size="40" text-anchor="middle" fill="#000" stroke="none">ক</text>',
 'pencil':'<path d="M8 40l2-9L32 9l7 7L17 38zM28 13l7 7M8 40l9-2"/>',
+'speech':'<path d="M6 10h36v22H20l-9 8v-8H6z"/><path d="M13 18h22M13 25h14"/>',
 'sprout':'<path d="M24 42V22M24 28C24 18 14 14 8 15c0 9 6 14 16 13zM24 24c0-8 8-13 16-12 0 9-7 14-16 12z"/>',
 }
 def ic(n, s=44, sw=2.6, cls=''):
@@ -47,11 +48,11 @@ UNITS = [
   spec=[('Causation','cause'),('Perspective','eye'),('Responsibility','shield')],
   add=['Cycles','Environment','Climate','Fairness','Equality and equity','Place','Citizenship','Reciprocity','Values'],
   atl=['Social skills','Thinking skills'], atli=['people','bulb'], lp=[('Caring','heart'),('Principled','scales')]),
- dict(n=3, theme='How we express ourselves', ticon='palette', ct='Everyone has a right to what they need, and communities share that responsibility.',
-  lines=[('Why some communities have more of what they need than others','globe'),('How people see fairness differently','scales'),('The rights and responsibilities people share','heart')],
-  spec=[('Causation','cause'),('Perspective','eye'),('Responsibility','shield')],
-  add=['Cycles','Environment','Climate','Fairness','Equality and equity','Place','Citizenship','Reciprocity','Values'],
-  atl=['Social skills','Thinking skills'], atli=['people','bulb'], lp=[('Caring','heart'),('Principled','scales')]),
+ dict(n=3, theme='How we express ourselves', ticon='palette', ct='Nature inspires people to create, and others find their own meaning in it.',
+  lines=[('How people notice and respond to the natural world','sprout'),('The forms people use to express what they notice','palette'),('How others find their own meaning in what someone made','speech')],
+  spec=[('Perspective','eye'),('Form','cube'),('Connection','link')],
+  add=['Biodiversity','Place','Perception','Expression','Habitat','Media','Interpretation','Audience','Response'],
+  atl=['Thinking skills','Communication skills'], atli=['bulb','speech'], lp=[('Open-minded','globe'),('Communicators','speech')]),
 ]
 
 def unit_page(u):
